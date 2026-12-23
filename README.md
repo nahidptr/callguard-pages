@@ -6,7 +6,10 @@ the app's code.
 - `index.html` is the Support URL.
 - `privacy.html` is the Privacy Policy URL.
 
-## Publish on GitHub Pages
+Live at https://nahidptr.github.io/callguard-pages/ (Pages deploys `main` from the root).
+Edit, commit and push; Pages redeploys in about a minute.
+
+## How it was published
 
 1. Create an empty **public** repo named `callguard-pages` on github.com. Pages needs public on a
    free account.
