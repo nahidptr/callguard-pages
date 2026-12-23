@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · Call Guard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <h1>Call Guard support</h1>
+  </header>
+  <p class="lede">Call Guard blocks calls by rules you write yourself: one number, or every number that starts the same way.</p>
+
+  <h2>Turn on blocking</h2>
+  <p>iOS asks you to switch call blockers on yourself:</p>
+  <ul>
+    <li><strong>iOS 18 and later:</strong> Settings → Apps → Phone → Call Blocking &amp; Identification → Call Guard.</li>
+    <li><strong>iOS 16 and 17:</strong> Settings → Phone → Call Blocking &amp; Identification → Call Guard.</li>
+  </ul>
+  <p>While it's off, the Rules screen says so.</p>
+
+  <h2>Questions</h2>
+  <p><strong>A number my rule covers still rang.</strong>
+    iOS doesn't block numbers saved in your Contacts. Check that Call Guard is switched on (above).
+    After a change, iOS can take a moment to load the new list.</p>
+  <p><strong>Why is there a limit?</strong>
+    iOS needs every number to block ahead of time, up to 2,000,000. A rule like "all numbers starting +91 140" can cover millions.
+    The app shows how many numbers each rule covers before you save it.</p>
+  <p><strong>Does the app have its own spam list?</strong>
+    No. It blocks only the numbers your rules cover. There's no list of ours and no list from other users.</p>
+  <p><strong>Where are my rules kept?</strong>
+    Only on your iPhone. See the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>Contact</h2>
+  <p id="contact">Ask a question or report a problem on <a id="issues" href="#">the issues page</a> (a free GitHub account is needed).</p>
+
+  <nav><a href="./">Support</a><a href="privacy.html">Privacy</a></nav>
+</main>
+<script>
+  // GitHub Pages serves this at <user>.github.io/<repo>/; the issues page is github.com/<user>/<repo>/issues.
+  const user = location.hostname.endsWith('.github.io') ? location.hostname.split('.')[0] : null;
+  const repo = location.pathname.split('/').filter(Boolean)[0];
+  if (user && repo) document.getElementById('issues').href = `https://github.com/${user}/${repo}/issues`;
+</script>
+</body>
+</html>
